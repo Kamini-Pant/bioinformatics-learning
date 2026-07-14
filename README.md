@@ -22,3 +22,11 @@ I am an MSc Botany graduate and an aspiring Bioinformatics & NGS Analyst.
 To build practical bioinformatics projects and prepare for research and industry roles.# bioinformatics-learning
 My journey to becoming a Bioinformatics and NGS Analyst and contribute to genomic research.
 
+## Learning Log 
+
+### Day 1
+
+-Created my GitHub Account 
+-Created my first repository
+-Learned what a README file
+
